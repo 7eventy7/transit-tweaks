@@ -1,0 +1,21 @@
+{
+  "Name": "Transit Tweaks",
+  "Author": "7eventy7",
+  "Version": "1.0.0",
+  "Description": "Overhauls the menu interface for all modes of transit.",
+  "UniqueID": "7eventy7.TransitTweaks",
+  "EntryDll": "TransitTweaks.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": [ "Nexus:56632" ],
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Pathoschild.CentralStation",
+      "IsRequired": false
+    }
+  ]
+}

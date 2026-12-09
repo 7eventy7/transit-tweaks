@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Activer le mod",
+  "config.enabled.description": "Active ou désactive toutes les fonctions du mod",
+
+  "config.section.menu": "Options du menu",
+  "config.section.menu.note": "Réglages précis du fonctionnement du menu de transport",
+
+  "config.style.name": "Style du menu",
+  "config.style.description": "Détermine la position verticale du menu de transport",
+  "config.style.Vanilla": "Original",
+  "config.style.Centered": "Centré",
+
+  "config.owner.name": "Menu des wagonnets",
+  "config.owner.description": "Détermine les correctifs à appliquer pour les autres mods de wagonnets",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Ignorer les wagonnets",
+
+  "config.cap.name": "Arrêts visibles max.",
+  "config.cap.description": "Détermine le nombre d'arrêts affichés avant que la liste ne défile",
+
+  "config.section.elements": "Éléments du menu",
+  "config.section.elements.note": "Affiche ou masque différents éléments du menu",
+
+  "config.icons.name": "Afficher les icônes",
+  "config.icons.description": "Affiche des icônes à côté des noms d'arrêts dans le menu de transport",
+
+  "config.areas.name": "Afficher les zones",
+  "config.areas.description": "Affiche les noms de zones sous forme d'étiquettes dans le menu de transport",
+
+  "config.separators.name": "Afficher les séparateurs",
+  "config.separators.description": "Affiche une fine ligne entre les arrêts dans le menu de transport",
+
+  "config.here.name": "Afficher l'arrêt actuel",
+  "config.here.description": "Affiche l'arrêt où vous vous trouvez dans le menu de transport",
+
+  "config.unavailable.name": "Afficher les arrêts inactifs",
+  "config.unavailable.description": "Affiche les arrêts inaccessibles dans le menu de transport",
+
+  "config.section.travel": "Ajustements supplémentaires",
+  "config.section.travel.note": "Quelques options supplémentaires à activer",
+
+  "config.fast.name": "Activer le voyage rapide",
+  "config.fast.description": "Passe les scènes de trajet en bateau et en bus après le premier visionnage",
+
+  "config.mount.name": "Transport à cheval",
+  "config.mount.description": "Ouvre le menu de transport à cheval, mais seul le joueur voyage",
+
+  "config.section.hotkeys": "Raccourcis de transport",
+  "config.hotkeys.note": "Ils fonctionnent uniquement quand un menu de transport est ouvert",
+
+  "config.next.name": "Arrêt suivant",
+  "config.next.description": "Sélectionne l'arrêt suivant, ou le dernier si aucun n'est surligné",
+
+  "config.previous.name": "Arrêt précédent",
+  "config.previous.description": "Sélectionne l'arrêt précédent, ou le premier si aucun n'est surligné",
+
+  "config.confirm.name": "Confirmer le voyage",
+  "config.confirm.description": "Confirme le voyage vers l'arrêt surligné",
+
+  "config.close.name": "Fermer le menu",
+  "config.close.description": "Ferme le menu de transport sans voyager",
+
+  "config.section.renames": "Renommer les arrêts",
+  "config.renames.note": "Chaque paire recherche un nom d'arrêt exact",
+  "config.rename.description": "Rechercher et remplacer les noms d'arrêts du menu de transport",
+  "config.rename.cancel": "Annuler",
+  "config.rename.save": "Enregistrer",
+  "config.rename.saveClose": "Enregistrer et fermer",
+  "config.rename.add": "Ajouter un arrêt",
+  "config.rename.find": "Rechercher",
+  "config.rename.replace": "Remplacer",
+
+  "menu.youAreHere": "Vous êtes ici",
+  "menu.unavailable": "Pas encore disponible",
+  "menu.cantAfford": "Pas assez d'or",
+
+  "network.Boat": "Bateau",
+  "network.Bus": "Bus",
+  "network.Train": "Train"
+}

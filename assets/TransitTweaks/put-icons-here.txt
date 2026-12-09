@@ -1,0 +1,23 @@
+Put stop icon PNGs in this folder. Capitals and spaces have to match, and the name ends in .png
+
+The menu looks for a file in this order:
+1. The full stop name as shown in game
+   > Example: "Stardew Valley - Bus Stop.png"
+
+2. The stop name which is the part after the dash
+   > Example: "Bus Stop.png"
+
+3. The area name which is the part before the dash
+   > Example: "Stardew Valley.png"
+
+4. If none of the above files can be found a default is used
+   > Default: "Default Stop.png"
+
+NOTES
+- The first file that exists is the one that is used. If none of them exist, that stop is drawn with no icon.
+
+- A stop with no dash, such as Calico Desert or Ginger Island, uses the area Stardew Valley.
+
+- Current Stop and Inactive Stop icons live in the seperate /Extras folder.
+
+- Icons only show while Enable Icons is on.

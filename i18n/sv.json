@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Aktivera modden",
+  "config.enabled.description": "Slår på eller av hela moddens funktioner",
+
+  "config.section.menu": "Menyalternativ",
+  "config.section.menu.note": "Finjustera hur resmenyn fungerar",
+
+  "config.style.name": "Menystil",
+  "config.style.description": "Bestämmer resmenyns vertikala position",
+  "config.style.Vanilla": "Original",
+  "config.style.Centered": "Centrerad",
+
+  "config.owner.name": "Gruvvagnsmeny",
+  "config.owner.description": "Bestämmer vilka patchar som används för andra gruvvagnsmoddar",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Lämna gruvvagnarna",
+
+  "config.cap.name": "Max antal synliga hållplatser",
+  "config.cap.description": "Bestämmer hur många hållplatser som visas innan listan går att rulla",
+
+  "config.section.elements": "Menyelement",
+  "config.section.elements.note": "Visa eller dölj olika delar av menyn",
+
+  "config.icons.name": "Visa ikoner",
+  "config.icons.description": "Visar ikoner bredvid hållplatsnamnen i resmenyn",
+
+  "config.areas.name": "Visa områdesetiketter",
+  "config.areas.description": "Visar områdesnamn som etiketter i resmenyn",
+
+  "config.separators.name": "Visa avdelare",
+  "config.separators.description": "Visar en svag linje mellan hållplatserna i resmenyn",
+
+  "config.here.name": "Visa nuvarande hållplats",
+  "config.here.description": "Visar hållplatsen du befinner dig vid i resmenyn",
+
+  "config.unavailable.name": "Visa inaktiva hållplatser",
+  "config.unavailable.description": "Visar hållplatser som inte går att nå i resmenyn",
+
+  "config.section.travel": "Extra justeringar",
+  "config.section.travel.note": "Några extra alternativ som du kan aktivera",
+
+  "config.fast.name": "Aktivera snabbresa",
+  "config.fast.description": "Hoppar över båt- och bussresans filmsekvenser efter första visningen",
+
+  "config.mount.name": "Res medan du rider",
+  "config.mount.description": "Öppna resmenyn medan du rider, men bara spelaren reser",
+
+  "config.section.hotkeys": "Snabbtangenter för resor",
+  "config.hotkeys.note": "Fungerar bara när en resmeny är öppen",
+
+  "config.next.name": "Nästa hållplats",
+  "config.next.description": "Välj nästa hållplats, eller den nedersta om ingen är markerad",
+
+  "config.previous.name": "Föregående hållplats",
+  "config.previous.description": "Välj föregående hållplats, eller den översta om ingen är markerad",
+
+  "config.confirm.name": "Bekräfta resa",
+  "config.confirm.description": "Bekräfta resan till den markerade hållplatsen",
+
+  "config.close.name": "Stäng menyn",
+  "config.close.description": "Stäng resmenyn utan att resa",
+
+  "config.section.renames": "Byt namn på hållplatser",
+  "config.renames.note": "Varje par söker efter ett exakt hållplatsnamn",
+  "config.rename.description": "Sök och ersätt hållplatsnamn i resmenyn",
+  "config.rename.cancel": "Avbryt",
+  "config.rename.save": "Spara",
+  "config.rename.saveClose": "Spara och stäng",
+  "config.rename.add": "Lägg till hållplats",
+  "config.rename.find": "Sök",
+  "config.rename.replace": "Ersätt",
+
+  "menu.youAreHere": "Du är här",
+  "menu.unavailable": "Inte tillgänglig än",
+  "menu.cantAfford": "Inte tillräckligt med guld",
+
+  "network.Boat": "Båt",
+  "network.Bus": "Buss",
+  "network.Train": "Tåg"
+}

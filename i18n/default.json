@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Enable Mod",
+  "config.enabled.description": "Toggles the functionality of the entire mod",
+
+  "config.section.menu": "Menu Options",
+  "config.section.menu.note": "Fine tuning of the transit menu functionality",
+
+  "config.style.name": "Menu Style",
+  "config.style.description": "Determines the vertical position of the transit menu",
+  "config.style.Vanilla": "Vanilla",
+  "config.style.Centered": "Centered",
+
+  "config.owner.name": "Minecart Menu",
+  "config.owner.description": "Determines patches to apply for other minecart mods",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Leave minecarts",
+
+  "config.cap.name": "Max Visible Stops",
+  "config.cap.description": "Determines how many stops are shown before the list scrolls",
+
+  "config.section.elements": "Menu Elements",
+  "config.section.elements.note": "Toggle the visibility of various menu components",
+
+  "config.icons.name": "Show Icons",
+  "config.icons.description": "Display icons next to stop names in the transit menu",
+
+  "config.areas.name": "Show Area Tags",
+  "config.areas.description": "Displays area names as tag style notes in the transit menu",
+
+  "config.separators.name": "Show Separators",
+  "config.separators.description": "Displays a faint line between each stop in the transit menu",
+
+  "config.here.name": "Show Current Stop",
+  "config.here.description": "Displays the stop you are currently at in the transit menu",
+
+  "config.unavailable.name": "Show Inactive Stops",
+  "config.unavailable.description": "Displays stops that cannot be accessed in the transit menu",
+
+  "config.section.travel": "Extra Tweaks",
+  "config.section.travel.note": "A few extra options you can enable",
+
+  "config.fast.name": "Enable Fast Travel",
+  "config.fast.description": "Skips the boat and bus ride cutscenes after first time viewing",
+
+  "config.mount.name": "Transit While Mounted",
+  "config.mount.description": "Access transit menu while mounted but only the player travels",
+
+  "config.section.hotkeys": "Transit Hotkeys",
+  "config.hotkeys.note": "These only work while a transit menu is currently open",
+
+  "config.next.name": "Next Stop",
+  "config.next.description": "Select the next stop, or bottom stop if unhighlighted",
+
+  "config.previous.name": "Previous Stop",
+  "config.previous.description": "Select the previous stop, or top stop if unhighlighted",
+
+  "config.confirm.name": "Confirm Travel",
+  "config.confirm.description": "Confirm travel to the currently highlighted stop",
+
+  "config.close.name": "Close Menu",
+  "config.close.description": "Close the transit menu without traveling",
+
+  "config.section.renames": "Rename Stops",
+  "config.renames.note": "Each pair looks for one exact stop name",
+  "config.rename.description": "Find and replace transit menu stop names",
+  "config.rename.cancel": "Cancel",
+  "config.rename.save": "Save",
+  "config.rename.saveClose": "Save & Close",
+  "config.rename.add": "Add Stop",
+  "config.rename.find": "Find",
+  "config.rename.replace": "Replace",
+
+  "menu.youAreHere": "You are here",
+  "menu.unavailable": "Not available yet",
+  "menu.cantAfford": "Not enough gold",
+
+  "network.Boat": "Boat",
+  "network.Bus": "Bus",
+  "network.Train": "Train"
+}
