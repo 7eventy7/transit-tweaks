@@ -13,7 +13,7 @@ All the wonderful individuals that helped contribute to this mod in some way!
 
 ---
 
-### LANGUAGE TRANSLATORS
+## LANGUAGE TRANSLATORS
 #### - Individuals that translated the default config into new languages
 > **Spanish / Español**  
 ➤ Hejej222
