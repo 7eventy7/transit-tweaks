@@ -5,6 +5,7 @@ All the wonderful individuals that helped contribute to this mod in some way!
 ---
 
 ## ARTIST ATTRIBUTION
+#### - Modders who helped bring this project to life
 > **Mod Author**  
 ➤ 7eventy7
 
