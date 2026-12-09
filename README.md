@@ -74,7 +74,7 @@ Additionally Supported Languages:
 
 ### Check out what has been added or changed in every version!
 
-> [Changelog](CHANGELOG_URL)
+> [Changelog](https://github.com/7eventy7/transit-tweaks/blob/main/CHANGELOG.md)
 
 ---
 
@@ -82,7 +82,7 @@ Additionally Supported Languages:
 
 ### All the wonderful individuals that helped contribute to this mod in some way!
 
-> [Credits](CREDITS_URL)
+> [Credits](https://github.com/7eventy7/transit-tweaks/blob/main/CREDITS.md)
 
 
 
