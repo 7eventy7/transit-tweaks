@@ -12,7 +12,7 @@ Getting around Stardew Valley should feel just as thoughtfully designed as the d
 *Adjust everything in-game with Generic Mod Config Menu (optional)*
 
 ### General Config:
-- **Menu Style:** Vanilla (bottom) or Centered (middle)
+- **Menu Style:** Vanilla or Centered
 - **Minecart Menu:** Auto / Transit Tweaks / Leave Minecarts
 - **Max Visible Stops:** 3 to 25
 - Show Icons, Area Tags, Separators, Current Stop, Inactive Stop
