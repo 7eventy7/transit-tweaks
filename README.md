@@ -69,19 +69,13 @@ Additionally Supported Languages:
 
 ---
 
-![changelog](https://i.imgur.com/98LLbP9.png)
-
+[![changelog]([https://i.imgur.com/bli2jwB.png](https://i.imgur.com/98LLbP9.png))](https://github.com/7eventy7/transit-tweaks/blob/main/CHANGELOG.md)
 ### Check out what has been added or changed in every version!
-
-> [Changelog](https://github.com/7eventy7/transit-tweaks/blob/main/CHANGELOG.md)
 
 ---
 
-![d-credits](https://i.imgur.com/bli2jwB.png)
-
+[![credits](https://i.imgur.com/bli2jwB.png)](https://github.com/7eventy7/transit-tweaks/blob/main/CREDITS.md)
 ### All the wonderful individuals that helped contribute to this mod in some way!
-
-> [Credits](https://github.com/7eventy7/transit-tweaks/blob/main/CREDITS.md)
 
 
 
