@@ -15,10 +15,9 @@ Getting around Stardew Valley should feel just as thoughtfully designed as the d
 - **Menu Style:** Vanilla or Centered
 - **Minecart Menu:** Auto / Transit Tweaks / Leave Minecarts
 - **Max Visible Stops:** 3 to 25
-- Show Icons, Area Tags, Separators, Current Stop, Inactive Stop
-- Next Stop, Previous Stop, Confirm Travel, Close Menu Keybinds
-- Enable Fast Travel *(default: on)*
-- Transit While Mounted *(default: off)*
+- **UI Elements:** Show Icons, Area Tags, Separators, Current Stop, Inactive Stop
+- **Keybinds:** Next Stop, Previous Stop, Confirm Travel, Close Menu
+- **Keybinds:** Enable Fast Travel / Transit While Mounted
 
 ### Rename Stops:
 Give any stop your own label in the config menu. Replacements are also used for area tags and icon lookups. Names must match exactly, including dashes and area prefixes, and entries with an empty Find or Replace field are skipped entirely.
