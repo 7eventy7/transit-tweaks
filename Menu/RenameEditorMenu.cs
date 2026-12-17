@@ -250,12 +250,16 @@ internal sealed class RenameEditorMenu : IClickableMenu
 
     public override void receiveKeyPress(Keys key)
     {
-        if (key == Keys.Escape || Game1.options.doesInputListContain(Game1.options.menuButton, key))
+        // E is the menu key in a loaded save. While a field is focused it has to type.
+        bool menuKey = Game1.options.doesInputListContain(Game1.options.menuButton, key);
+        if (key == Keys.Escape || (menuKey && focused == null))
         {
             writeOnClose = false;
             exitThisMenu();
             return;
         }
+        if (menuKey)
+            return;
         if (key == Keys.Tab)
         {
             KeyboardState keys = Game1.GetKeyboardState();
@@ -301,6 +305,7 @@ internal sealed class RenameEditorMenu : IClickableMenu
         for (int i = first; i < last; i++)
         {
             Row row = rows[i];
+            DrawRowNumber(b, i + 1, row.Find.Y);
             row.Find.Draw(b);
             row.Replace.Draw(b);
             row.Remove.draw(b);
@@ -355,8 +360,10 @@ internal sealed class RenameEditorMenu : IClickableMenu
         float titleH = Game1.dialogueFont.MeasureString(ModEntry.T("config.section.renames")).Y;
         float noteH = Game1.smallFont.MeasureString(ModEntry.T("config.renames.note")).Y;
         Vector2 addSize = Game1.smallFont.MeasureString(ModEntry.T("config.rename.add"));
-        int addWidth = Math.Max(180, (int)addSize.X + 48);
-        addButton = new Rectangle(innerLeft, (int)(titleY + titleH + 8 + noteH + 16), addWidth, 44);
+        int addWidth = (int)Math.Ceiling(addSize.X) + 62;
+        int addHeight = (int)Math.Ceiling(addSize.Y) + 28;
+        int addY = (int)(titleY + titleH + 8 + noteH + 16);
+        addButton = new Rectangle(innerRight - addWidth, addY, addWidth, addHeight);
 
         float previousZoom = SpriteText.fontPixelZoom;
         SpriteText.fontPixelZoom = ButtonZoom;
@@ -374,15 +381,17 @@ internal sealed class RenameEditorMenu : IClickableMenu
 
         bool scrolling = rows.Count > visible;
         int contentRight = scrolling ? innerRight - 20 : innerRight;
-        int boxWidth = Math.Max(160, (contentRight - innerLeft - 16 - removeSize - 16) / 2);
+        int numberGutter = (int)Math.Ceiling(Game1.smallFont.MeasureString(Math.Max(1, rows.Count).ToString()).X) + 14;
+        int fieldsLeft = innerLeft + numberGutter;
+        int boxWidth = Math.Max(160, (contentRight - fieldsLeft - 16 - removeSize - 16) / 2);
 
         for (int i = 0; i < rows.Count; i++)
         {
             int y = listTop + (i - scroll) * rowHeight;
             Row row = rows[i];
-            PlaceBox(row.Find, innerLeft, y, boxWidth);
-            PlaceBox(row.Replace, innerLeft + boxWidth + 16, y, boxWidth);
-            int removeX = innerLeft + boxWidth + 16 + boxWidth + 16;
+            PlaceBox(row.Find, fieldsLeft, y, boxWidth);
+            PlaceBox(row.Replace, fieldsLeft + boxWidth + 16, y, boxWidth);
+            int removeX = fieldsLeft + boxWidth + 16 + boxWidth + 16;
             int removeY = y + (boxTexture.Height - removeSize) / 2;
             row.Remove.bounds = new Rectangle(removeX, removeY, removeSize, removeSize);
         }
@@ -401,6 +410,16 @@ internal sealed class RenameEditorMenu : IClickableMenu
             barTrack = Rectangle.Empty;
             barThumb = Rectangle.Empty;
         }
+    }
+
+    /// <summary>One number for the find and replace boxes on this row, right-aligned in the gutter.</summary>
+    private void DrawRowNumber(SpriteBatch b, int number, int boxY)
+    {
+        string label = number.ToString();
+        Vector2 size = Game1.smallFont.MeasureString(label);
+        float x = rows[0].Find.X - 14 - size.X;
+        float y = boxY + (boxTexture.Height - size.Y) / 2f;
+        Utility.drawTextWithShadow(b, label, Game1.smallFont, new Vector2(x, y), Game1.textColor * 0.55f, 1f, -1f, -1, -1, 0.45f);
     }
 
     private int VisibleCount() => Math.Max(1, listView.Height / Math.Max(1, rowHeight));

@@ -466,7 +466,7 @@ internal sealed class TransitMenu : IClickableMenu
         {
             int iconY = bounds.Y + Math.Max(0, (bounds.Height - StopIconSize) / 2);
             int iconX = textX - IconGap - StopIconSize;
-            b.Draw(line.Icon, new Rectangle(iconX, iconY, StopIconSize, StopIconSize), dim ? Color.White * 0.45f : Color.White);
+            DrawStopIcon(b, line.Icon, iconX, iconY, dim);
         }
 
         SplitName(line.Display, out string name, out string area);
@@ -535,6 +535,21 @@ internal sealed class TransitMenu : IClickableMenu
         texture.SetData(pixels);
         roundTex = texture;
         return texture;
+    }
+
+    /// <summary>
+    /// Same two-pass shadow as <see cref="Utility.drawTextWithShadow"/>: three pixels left and down,
+    /// then three pixels down, in the dialogue shadow color. The mask is white so the tint stays flat.
+    /// Markers in Extras are drawn without it.
+    /// </summary>
+    private static void DrawStopIcon(SpriteBatch b, Texture2D icon, int x, int y, bool dim)
+    {
+        Texture2D mask = IconLoader.WhiteMask(icon);
+        var shadow = new Color(221, 148, 84);
+        var box = new Rectangle(x, y, StopIconSize, StopIconSize);
+        b.Draw(mask, new Rectangle(box.X - 3, box.Y + 3, box.Width, box.Height), shadow);
+        b.Draw(mask, new Rectangle(box.X, box.Y + 3, box.Width, box.Height), shadow);
+        b.Draw(icon, box, dim ? Color.White * 0.45f : Color.White);
     }
 
     /// <summary>Current and inactive markers sit just after the stop name, at their own shape.</summary>

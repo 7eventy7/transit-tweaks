@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Включить Мод",
+  "config.enabled.description": "Включает/выключает функциональность всего мода",
+
+  "config.section.menu": "Меню Опций",
+  "config.section.menu.note": "Углубленная настройка меню транзита",
+
+  "config.style.name": "Стиль Меню",
+  "config.style.description": "Изменяет положение меню транзита",
+  "config.style.Vanilla": "Стандартный",
+  "config.style.Centered": "По центру",
+
+  "config.owner.name": "Меню Вагонетки",
+  "config.owner.description": "Патчи совместимости для других модов на вагонетоки",
+  "config.owner.Auto": "Авто",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Выйти из вагонетки",
+
+  "config.cap.name": "Максимальные Видимые Остановки",
+  "config.cap.description": "Определяет, сколько остановок отображается до появлением прокрутки списка",
+
+  "config.section.elements": "Меню Элементов",
+  "config.section.elements.note": "Включает/Выключает видимость разных элементов меню мода",
+
+  "config.icons.name": "Показ Иконок",
+  "config.icons.description": "Показывает иконки перед названием остановки в транзитном меню",
+
+  "config.areas.name": "Показ Названия Зон",
+  "config.areas.description": "Показывает название зоны как префикс в транзитном меню",
+
+  "config.separators.name": "Показ Разделителей",
+  "config.separators.description": "Показывает линию между каждой остановкой в транзитном меню",
+
+  "config.here.name": "Показать Текущую Остановку",
+  "config.here.description": "Показывает остановку, на которой вы находитесь, в транзитном меню",
+
+  "config.unavailable.name": "Показывать Неактивные Остановки",
+  "config.unavailable.description": "Показывает остановки, которые не могут быть доступны в транзитном меню",
+
+  "config.section.travel": "Дополнительные Опции",
+  "config.section.travel.note": "Дополнительные опции, которые вы можете включить",
+
+  "config.fast.name": "Включить Быстрое Путешествие",
+  "config.fast.description": "Пропускает кат-сцену с лодкой и поездкой на автобусе после первого показа",
+
+  "config.mount.name": "Транзит Верхом На Лошади",
+  "config.mount.description": "Позволяет использовать транзитное меню во время езды, но перемещается только игрок",
+
+  "config.section.hotkeys": "Горячие Клавиши",
+  "config.hotkeys.note": "Они работают только пока транзитное меню открыто",
+
+  "config.next.name": "Следующая Остановка",
+  "config.next.description": "Выберите следующую остановку, или последнюю остановку за списком, если не выбрано",
+
+  "config.previous.name": "Предыдущая Остановка",
+  "config.previous.description": "Выберите предыдущую остановку, или начальную остановку за списком, если не выбрано",
+
+  "config.confirm.name": "Подтвердить Путешествие",
+  "config.confirm.description": "Подтвердить путешествие к выбранной остановке",
+
+  "config.close.name": "Закрыть Меню",
+  "config.close.description": "Закрыть транзитное меню без путешествия",
+
+  "config.section.renames": "Переименовать остановку",
+  "config.renames.note": "Находит первую остановку с указанным названием и заменяет его",
+  "config.rename.description": "Найдите и замените название остановки",
+  "config.rename.cancel": "Отменить",
+  "config.rename.save": "Сохранить",
+  "config.rename.saveClose": "Сохранить и выйти",
+  "config.rename.add": "Добавить остановку",
+  "config.rename.find": "Найти",
+  "config.rename.replace": "Заменить",
+
+  "menu.youAreHere": "Вы здесь",
+  "menu.unavailable": "Еще недоступно",
+  "menu.cantAfford": "Недостаточно золота",
+
+  "network.Boat": "Лодка",
+  "network.Bus": "Автобус",
+  "network.Train": "Поезд"
+}

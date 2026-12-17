@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Увімкнути Мод",
+  "config.enabled.description": "Вмикає/вимикає функціональність усього мода",
+
+  "config.section.menu": "Меню Налаштувань",
+  "config.section.menu.note": "Детальне налаштування меню транзиту",
+
+  "config.style.name": "Стиль Меню",
+  "config.style.description": "Змінює розташування меню транзиту",
+  "config.style.Vanilla": "Стандартний",
+  "config.style.Centered": "По центру",
+
+  "config.owner.name": "Меню Вагонетки",
+  "config.owner.description": "Патчі сумісності для інших модів на вагонетки",
+  "config.owner.Auto": "Авто",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Вихід з вагонетки",
+
+  "config.cap.name": "Максимум Видимих Зупинок",
+  "config.cap.description": "Визначає, скільки зупинок відображається до появи прокручування списку",
+
+  "config.section.elements": "Меню Елементів",
+  "config.section.elements.note": "Вмикає/вимикає видимість різних елементів меню мода",
+
+  "config.icons.name": "Показ Іконок",
+  "config.icons.description": "Показує іконки перед назвою зупинки в меню транзиту",
+
+  "config.areas.name": "Показ Назв Зон",
+  "config.areas.description": "Показує назву зони як префікс у меню транзиту",
+
+  "config.separators.name": "Показ Розділювачів",
+  "config.separators.description": "Показує лінію між зупинками в меню транзиту",
+
+  "config.here.name": "Показ Поточних Зупинки",
+  "config.here.description": "Показує зупинку, на якій ви перебуваєте, у меню транзиту",
+
+  "config.unavailable.name": "Показ Неактивних Зупинок",
+  "config.unavailable.description": "Показує недоступні зупинки в меню транзиту",
+
+  "config.section.travel": "Додаткові Опції",
+  "config.section.travel.note": "Додаткові функції, які ви можете увімкнути",
+
+  "config.fast.name": "Увімкнути Швидке Переміщення",
+  "config.fast.description": "Пропускає кат-сцену поїздки на човні та автобусі після першого перегляду",
+
+  "config.mount.name": "Переміщення Верхи На Коні",
+  "config.mount.description": "Дозволяє використовувати меню транзиту верхи, але переміщується лише гравець",
+
+  "config.section.hotkeys": "Гарячі Клавіші",
+  "config.hotkeys.note": "Працюють лише під час відкритого меню транзиту",
+
+  "config.next.name": "Наступна Зупинка",
+  "config.next.description": "Вибрати наступну зупинку або останню за списком, якщо нічого не вибрано",
+
+  "config.previous.name": "Попередня Зупинка",
+  "config.previous.description": "Вибрати попередню зупинку або першу за списком, якщо нічого не вибрано",
+
+  "config.confirm.name": "Підтвердити Подорож",
+  "config.confirm.description": "Підтвердити переміщення до вибраної зупинки",
+
+  "config.close.name": "Закрити Меню",
+  "config.close.description": "Закрити меню транзиту без переміщення",
+
+  "config.section.renames": "Перейменування зупинки",
+  "config.renames.note": "Знаходить першу зупинку з вказаною назвою та замінює її",
+  "config.rename.description": "Знайдіть і замініть назву зупинки",
+  "config.rename.cancel": "Скасувати",
+  "config.rename.save": "Зберегти",
+  "config.rename.saveClose": "Зберегти та вийти",
+  "config.rename.add": "Додати зупинку",
+  "config.rename.find": "Знайти",
+  "config.rename.replace": "Замінити",
+
+  "menu.youAreHere": "Ви тут",
+  "menu.unavailable": "Ще недоступно",
+  "menu.cantAfford": "Недостатньо коштів",
+
+  "network.Boat": "Човен",
+  "network.Bus": "Автобус",
+  "network.Train": "Потяг"
+}

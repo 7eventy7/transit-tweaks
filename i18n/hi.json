@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= मॉड सक्षम करें",
+  "config.enabled.description": "पूरे मॉड की कार्यक्षमता चालू या बंद करता है",
+
+  "config.section.menu": "मेनू विकल्प",
+  "config.section.menu.note": "ट्रांज़िट मेनू की कार्यक्षमता की बारीक ट्यूनिंग",
+
+  "config.style.name": "मेनू शैली",
+  "config.style.description": "ट्रांज़िट मेनू की ऊर्ध्वाधर स्थिति तय करता है",
+  "config.style.Vanilla": "मूल",
+  "config.style.Centered": "केंद्रित",
+
+  "config.owner.name": "खदान गाड़ी मेनू",
+  "config.owner.description": "अन्य खदान गाड़ी मॉड के लिए लागू किए जाने वाले पैच तय करता है",
+  "config.owner.Auto": "स्वचालित",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "खदान गाड़ियों को न छेड़ें",
+
+  "config.cap.name": "अधिकतम दिखने वाले स्टॉप",
+  "config.cap.description": "सूची स्क्रॉल होने से पहले कितने स्टॉप दिखाए जाएँ, यह तय करता है",
+
+  "config.section.elements": "मेनू तत्व",
+  "config.section.elements.note": "मेनू के विभिन्न घटकों की दृश्यता चालू या बंद करें",
+
+  "config.icons.name": "आइकन दिखाएँ",
+  "config.icons.description": "ट्रांज़िट मेनू में स्टॉप के नामों के बगल में आइकन दिखाता है",
+
+  "config.areas.name": "क्षेत्र टैग दिखाएँ",
+  "config.areas.description": "ट्रांज़िट मेनू में क्षेत्रों के नाम टैग की तरह दिखाता है",
+
+  "config.separators.name": "विभाजक दिखाएँ",
+  "config.separators.description": "ट्रांज़िट मेनू में हर स्टॉप के बीच एक हल्की रेखा दिखाता है",
+
+  "config.here.name": "वर्तमान स्टॉप दिखाएँ",
+  "config.here.description": "ट्रांज़िट मेनू में वह स्टॉप दिखाता है जहाँ आप अभी हैं",
+
+  "config.unavailable.name": "निष्क्रिय स्टॉप दिखाएँ",
+  "config.unavailable.description": "ट्रांज़िट मेनू में वे स्टॉप दिखाता है जहाँ अभी पहुँचा नहीं जा सकता",
+
+  "config.section.travel": "अतिरिक्त बदलाव",
+  "config.section.travel.note": "कुछ अतिरिक्त विकल्प जिन्हें आप चालू कर सकते हैं",
+
+  "config.fast.name": "तेज़ यात्रा सक्षम करें",
+  "config.fast.description": "पहली बार देखने के बाद नाव और बस यात्रा के दृश्य छोड़ देता है",
+
+  "config.mount.name": "सवारी पर रहते हुए ट्रांज़िट",
+  "config.mount.description": "सवारी पर रहते हुए भी ट्रांज़िट मेनू खोलने देता है, लेकिन केवल खिलाड़ी यात्रा करता है",
+
+  "config.section.hotkeys": "ट्रांज़िट हॉटकी",
+  "config.hotkeys.note": "ये केवल तभी काम करती हैं जब ट्रांज़िट मेनू खुला हो",
+
+  "config.next.name": "अगला स्टॉप",
+  "config.next.description": "अगला स्टॉप चुनता है, या कोई चुना हुआ न हो तो सबसे नीचे वाला स्टॉप",
+
+  "config.previous.name": "पिछला स्टॉप",
+  "config.previous.description": "पिछला स्टॉप चुनता है, या कोई चुना हुआ न हो तो सबसे ऊपर वाला स्टॉप",
+
+  "config.confirm.name": "यात्रा की पुष्टि करें",
+  "config.confirm.description": "चुने हुए स्टॉप की यात्रा की पुष्टि करता है",
+
+  "config.close.name": "मेनू बंद करें",
+  "config.close.description": "यात्रा किए बिना ट्रांज़िट मेनू बंद करता है",
+
+  "config.section.renames": "स्टॉप का नाम बदलें",
+  "config.renames.note": "हर जोड़ी एक सटीक स्टॉप नाम खोजती है",
+  "config.rename.description": "ट्रांज़िट मेनू में स्टॉप के नाम खोजें और बदलें",
+  "config.rename.cancel": "रद्द करें",
+  "config.rename.save": "सहेजें",
+  "config.rename.saveClose": "सहेजें और बंद करें",
+  "config.rename.add": "स्टॉप जोड़ें",
+  "config.rename.find": "खोजें",
+  "config.rename.replace": "बदलें",
+
+  "menu.youAreHere": "आप यहाँ हैं",
+  "menu.unavailable": "अभी उपलब्ध नहीं",
+  "menu.cantAfford": "पर्याप्त गोल्ड नहीं है",
+
+  "network.Boat": "नाव",
+  "network.Bus": "बस",
+  "network.Train": "ट्रेन"
+}

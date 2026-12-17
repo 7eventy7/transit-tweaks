@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Modu Etkinleştir",
+  "config.enabled.description": "Modu açıp kapamaya yarar",
+
+  "config.section.menu": "Mod Menü Ayarları",
+  "config.section.menu.note": "Moda ince ayar yapmaya imkan sağlar",
+
+  "config.style.name": "Menü Stili",
+  "config.style.description": "Menünün Dikey konunmunu ayarlamya olank sağlar",
+  "config.style.Vanilla": "Vanilla",
+  "config.style.Centered": "Ortalanmış",
+
+  "config.owner.name": "Minecart Menü",
+  "config.owner.description": "Diğer durakalrı minecraft şeklinde ayarlar",
+  "config.owner.Auto": "Otomatik",
+  "config.owner.TransitTweaks": "Ulaşım ayarları",
+  "config.owner.LeaveMinecarts": "Vagondan Çık ",
+
+  "config.cap.name": "En Fazla Görülebilecek durak sayısı",
+  "config.cap.description": "Listede kaç tane durak olacağını belirler",
+
+  "config.section.elements": "Menü Öğeleri",
+  "config.section.elements.note": "Menü öğelerini gösterir",
+
+  "config.icons.name": "Simgeleri Göster",
+  "config.icons.description": "Madem arabası menüsünde durak adlarının yanında simgeleri görüntüleme ",
+
+  "config.areas.name": "Yer Etiketlerini Göster",
+  "config.areas.description": "YErler ile ilgili notlar gözükür",
+
+  "config.separators.name": "Ayırıcıları Göster",
+  "config.separators.description": "Maden arabaları arasında silik bir çizgi belirir",
+
+  "config.here.name": "Mevcut Durağı Göster",
+  "config.here.description": "Hâlihazırda bulunduğunuz durağı gösterir",
+
+  "config.unavailable.name": "Etkin Olmayan Durakları Göster",
+  "config.unavailable.description": "Açık olmayan durakları gösterir",
+
+  "config.section.travel": "Extra İnce Ayar",
+  "config.section.travel.note": "Birkaç yeni ayar ekler",
+
+  "config.fast.name": "Hızlı seyahatı AKtifleştir",
+  "config.fast.description": "Otobüs ve Gemi mini sahnelerini atlar",
+
+  "config.mount.name": "At ile seyahat",
+  "config.mount.description": "Sadece oyuncu diğer konuma geçer",
+
+  "config.section.hotkeys": "Kısayol ekle",
+  "config.hotkeys.note": "Bunlar yalnızca bir geçiş menüsü o an açıkken işe yarar.",
+
+  "config.next.name": "Sonraki durak",
+  "config.next.description": "Bir sonraki durağı seçin; eğer hiçbir durak vurgulanmamışsa, en alttaki durağı seçin.",
+
+  "config.previous.name": "Önceki durak",
+  "config.previous.description": "Önceki durağı seçin; hiçbir durak vurgulanmamışsa en üstteki durağı seçin",
+
+  "config.confirm.name": "Yolculuğu Onayla",
+  "config.confirm.description": "Şu anda vurgulanmış olan durağa seyahati onaylayın",
+
+  "config.close.name": "Menüyü Kapat",
+  "config.close.description": "Maden Arabası menüsünü kapat",
+
+  "config.section.renames": "Durakları Yeniden Adlandır",
+  "config.renames.note": "Her bir çift, tam olarak bir durak adı arar.",
+  "config.rename.description": "Toplu taşıma menüsündeki durak adlarını bul ve değiştir",
+  "config.rename.cancel": "Vazgeç",
+  "config.rename.save": "Kaydet",
+  "config.rename.saveClose": "Kaydet & Kapat",
+  "config.rename.add": "Durak Ekle",
+  "config.rename.find": "Bul",
+  "config.rename.replace": "Yer değiştirmek",
+
+  "menu.youAreHere": "Buradasın",
+  "menu.unavailable": "Henüz aktif değil",
+  "menu.cantAfford": "Yeterli Paranız yok",
+
+  "network.Boat": "Gemi",
+  "network.Bus": "Otobüs",
+  "network.Train": "Tren"
+}

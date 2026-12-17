@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Attiva mod",
+  "config.enabled.description": "Attiva/disattiva le funzioni dell'intera mod",
+
+  "config.section.menu": "Opzioni del menu",
+  "config.section.menu.note": "Opzioni dettagliate del menu di trasporto",
+
+  "config.style.name": "Stile del menu",
+  "config.style.description": "Determina la posizione verticale del menu di trasporto",
+  "config.style.Vanilla": "Originale",
+  "config.style.Centered": "Centrato",
+
+  "config.owner.name": "Menu dei carrelli",
+  "config.owner.description": "Determina le patch da applicare per altre mod dei carrelli",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Non modificare i carrelli",
+
+  "config.cap.name": "Massimo di fermate visibili",
+  "config.cap.description": "Determina quante fermate vengono mostrate prima che l'elenco scorra",
+
+  "config.section.elements": "Elementi del menu",
+  "config.section.elements.note": "Attiva/disattiva la visibilità di vari componenti del menu",
+
+  "config.icons.name": "Mostra icone",
+  "config.icons.description": "Mostra le icone accanto ai nomi delle fermate nel menu di trasporto",
+
+  "config.areas.name": "Mostra etichette area",
+  "config.areas.description": "Mostra i nomi delle aree come etichette nel menu di trasporto",
+
+  "config.separators.name": "Mostra separatori",
+  "config.separators.description": "Mostra una linea sottile tra una fermata e l'altra nel menu di trasporto",
+
+  "config.here.name": "Mostra fermata attuale",
+  "config.here.description": "Mostra la fermata in cui ti trovi attualmente nel menu di trasporto",
+
+  "config.unavailable.name": "Mostra fermate non disponibili",
+  "config.unavailable.description": "Mostra le fermate non accessibili nel menu di trasporto",
+
+  "config.section.travel": "Modifiche extra",
+  "config.section.travel.note": "Alcune opzioni aggiuntive che puoi attivare",
+
+  "config.fast.name": "Attiva viaggio rapido",
+  "config.fast.description": "Salta i filmati del viaggio in barca e in autobus dopo averli visti la prima volta",
+
+  "config.mount.name": "Trasporto in sella",
+  "config.mount.description": "Permette di aprire il menu di trasporto in sella, ma viaggia solo il giocatore",
+
+  "config.section.hotkeys": "Tasti rapidi di trasporto",
+  "config.hotkeys.note": "Funzionano solo quando il menu di trasporto è aperto",
+
+  "config.next.name": "Fermata successiva",
+  "config.next.description": "Seleziona la fermata successiva, o l'ultima se nessuna è evidenziata",
+
+  "config.previous.name": "Fermata precedente",
+  "config.previous.description": "Seleziona la fermata precedente, o la prima se nessuna è evidenziata",
+
+  "config.confirm.name": "Conferma viaggio",
+  "config.confirm.description": "Conferma il viaggio verso la fermata attualmente evidenziata",
+
+  "config.close.name": "Chiudi menu",
+  "config.close.description": "Chiudi il menu di trasporto senza viaggiare",
+
+  "config.section.renames": "Rinomina fermate",
+  "config.renames.note": "Ogni coppia cerca il nome esatto di una fermata",
+  "config.rename.description": "Trova e sostituisci i nomi delle fermate nel menu di trasporto",
+  "config.rename.cancel": "Annulla",
+  "config.rename.save": "Salva",
+  "config.rename.saveClose": "Salva e chiudi",
+  "config.rename.add": "Aggiungi fermata",
+  "config.rename.find": "Trova",
+  "config.rename.replace": "Sostituisci",
+
+  "menu.youAreHere": "Sei qui",
+  "menu.unavailable": "Non ancora disponibile",
+  "menu.cantAfford": "Oro insufficiente",
+
+  "network.Boat": "Barca",
+  "network.Bus": "Autobus",
+  "network.Train": "Treno"
+}

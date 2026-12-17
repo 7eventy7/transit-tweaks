@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Mod aktivieren",
+  "config.enabled.description": "Schaltet die Funktionen des gesamten Mods ein oder aus",
+
+  "config.section.menu": "Menüoptionen",
+  "config.section.menu.note": "Feinabstimmung der Funktionen des Transportmenüs",
+
+  "config.style.name": "Menüstil",
+  "config.style.description": "Legt die vertikale Position des Transportmenüs fest",
+  "config.style.Vanilla": "Original",
+  "config.style.Centered": "Zentriert",
+
+  "config.owner.name": "Loren-Menü",
+  "config.owner.description": "Legt fest, welche Patches für andere Loren-Mods angewendet werden",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Loren nicht verändern",
+
+  "config.cap.name": "Max. sichtbare Haltestellen",
+  "config.cap.description": "Legt fest, wie viele Haltestellen angezeigt werden, bevor die Liste scrollt",
+
+  "config.section.elements": "Menüelemente",
+  "config.section.elements.note": "Blendet verschiedene Menübestandteile ein oder aus",
+
+  "config.icons.name": "Symbole anzeigen",
+  "config.icons.description": "Zeigt im Transportmenü Symbole neben den Haltestellennamen an",
+
+  "config.areas.name": "Gebietsmarkierungen anzeigen",
+  "config.areas.description": "Zeigt Gebietsnamen als Markierungen im Transportmenü an",
+
+  "config.separators.name": "Trennlinien anzeigen",
+  "config.separators.description": "Zeigt im Transportmenü eine dezente Linie zwischen den Haltestellen an",
+
+  "config.here.name": "Aktuelle Haltestelle anzeigen",
+  "config.here.description": "Zeigt im Transportmenü die Haltestelle an, an der du dich gerade befindest",
+
+  "config.unavailable.name": "Inaktive Haltestellen anzeigen",
+  "config.unavailable.description": "Zeigt im Transportmenü Haltestellen an, die nicht erreichbar sind",
+
+  "config.section.travel": "Zusatzoptionen",
+  "config.section.travel.note": "Ein paar zusätzliche Optionen, die du aktivieren kannst",
+
+  "config.fast.name": "Schnellreise aktivieren",
+  "config.fast.description": "Überspringt die Boots- und Busfahrt-Szenen, nachdem du sie einmal gesehen hast",
+
+  "config.mount.name": "Transport im Sattel",
+  "config.mount.description": "Ermöglicht den Zugriff auf das Transportmenü auf dem Reittier, wobei nur der Spieler reist",
+
+  "config.section.hotkeys": "Transport-Tastenkürzel",
+  "config.hotkeys.note": "Funktionieren nur, solange ein Transportmenü geöffnet ist",
+
+  "config.next.name": "Nächste Haltestelle",
+  "config.next.description": "Wählt die nächste Haltestelle aus, oder die unterste, falls keine markiert ist",
+
+  "config.previous.name": "Vorherige Haltestelle",
+  "config.previous.description": "Wählt die vorherige Haltestelle aus, oder die oberste, falls keine markiert ist",
+
+  "config.confirm.name": "Reise bestätigen",
+  "config.confirm.description": "Bestätigt die Reise zur markierten Haltestelle",
+
+  "config.close.name": "Menü schließen",
+  "config.close.description": "Schließt das Transportmenü, ohne zu reisen",
+
+  "config.section.renames": "Haltestellen umbenennen",
+  "config.renames.note": "Jedes Paar sucht nach genau einem Haltestellennamen",
+  "config.rename.description": "Haltestellennamen im Transportmenü suchen und ersetzen",
+  "config.rename.cancel": "Abbrechen",
+  "config.rename.save": "Speichern",
+  "config.rename.saveClose": "Speichern & schließen",
+  "config.rename.add": "Haltestelle hinzufügen",
+  "config.rename.find": "Suchen",
+  "config.rename.replace": "Ersetzen",
+
+  "menu.youAreHere": "Du bist hier",
+  "menu.unavailable": "Noch nicht verfügbar",
+  "menu.cantAfford": "Nicht genug Gold",
+
+  "network.Boat": "Boot",
+  "network.Bus": "Bus",
+  "network.Train": "Zug"
+}

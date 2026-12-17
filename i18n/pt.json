@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Ativar mod",
+  "config.enabled.description": "Alterna a funcionalidade do mod inteiro",
+
+  "config.section.menu": "Ajustes do menu",
+  "config.section.menu.note": "Ajustes detalhados do menu de transporte",
+
+  "config.style.name": "Estilo de menu",
+  "config.style.description": "Determina a posição vertical do menu de transporte",
+  "config.style.Vanilla": "Original",
+  "config.style.Centered": "Centrado",
+
+  "config.owner.name": "Menu de carrinhos",
+  "config.owner.description": "Determina os patches que se aplicam para outros mods de carrinhos",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Não tocar nos carrinhos",
+
+  "config.cap.name": "Máx. de paradas visíveis",
+  "config.cap.description": "Determina quantas paradas são mostradas antes que a lista se desloque",
+
+  "config.section.elements": "Elementos de menu",
+  "config.section.elements.note": "Alterna a visibilidade de vários elementos do menu",
+
+  "config.icons.name": "Mostrar ícones",
+  "config.icons.description": "Mostra ícones junto dos nomes das paradas no menu de transporte",
+
+  "config.areas.name": "Mostrar etiquetas da área",
+  "config.areas.description": "Mostra o nome das áreas como etiquetas no menu de transporte",
+
+  "config.separators.name": "Mostrar separadores",
+  "config.separators.description": "Mostra uma linha suave entre cada parada no menu de transporte",
+
+  "config.here.name": "Mostrar parada atual",
+  "config.here.description": "Mostra a parada em que você está no menu de transporte",
+
+  "config.unavailable.name": "Mostrar paradas inativas",
+  "config.unavailable.description": "Mostra as paradas que não podem ser acessadas no menu de transporte",
+
+  "config.section.travel": "Ajustes adicionais",
+  "config.section.travel.note": "Algumas opções extras que pode ativar",
+
+  "config.fast.name": "Ativar viagem rápida",
+  "config.fast.description": "Omite as cenas do barco e do ônibus após vê-las pela primeira vez",
+
+  "config.mount.name": "Transporte montado",
+  "config.mount.description": "Acesse o menu de transporte enquanto montado, mas só o jogador viaja",
+
+  "config.section.hotkeys": "Atalhos de transporte",
+  "config.hotkeys.note": "Funcionam somente quando um menu de transporte está aberto",
+
+  "config.next.name": "Próxima parada",
+  "config.next.description": "Seleciona a próxima parada, ou a última se não houver nenhuma destacada",
+
+  "config.previous.name": "Parada anterior",
+  "config.previous.description": "Seleciona a parada anterior, ou a primeira se não houver nenhuma destacada",
+
+  "config.confirm.name": "Confirmar viajem",
+  "config.confirm.description": "Confirma viajem para a parada destacada",
+
+  "config.close.name": "Fechar menu",
+  "config.close.description": "Fecha o menu de transporte sem viajar",
+
+  "config.section.renames": "Renomear paradas",
+  "config.renames.note": "Cada par procura um nome de parada exato",
+  "config.rename.description": "Buscar e substituir nomes de paradas no menu de transporte",
+  "config.rename.cancel": "Cancelar",
+  "config.rename.save": "Salvar",
+  "config.rename.saveClose": "Salvar e fechar",
+  "config.rename.add": "Adicionar parada",
+  "config.rename.find": "Procurar",
+  "config.rename.replace": "Substituir",
+
+  "menu.youAreHere": "Você está aqui",
+  "menu.unavailable": "Ainda não disponível",
+  "menu.cantAfford": "Ouro insuficiente",
+
+  "network.Boat": "Barco",
+  "network.Bus": "Ônibus",
+  "network.Train": "Trem"
+}

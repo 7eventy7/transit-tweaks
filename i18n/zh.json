@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= 启用模组",
+  "config.enabled.description": "开启或关闭整个模组的功能",
+
+  "config.section.menu": "菜单选项",
+  "config.section.menu.note": "对传送菜单功能进行细致调整",
+
+  "config.style.name": "菜单样式",
+  "config.style.description": "决定传送菜单的垂直位置",
+  "config.style.Vanilla": "原版",
+  "config.style.Centered": "居中",
+
+  "config.owner.name": "矿车菜单",
+  "config.owner.description": "决定对其他矿车模组应用哪些补丁",
+  "config.owner.Auto": "自动",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "不修改矿车",
+
+  "config.cap.name": "最大可见站点数",
+  "config.cap.description": "决定列表开始滚动之前显示多少个站点",
+
+  "config.section.elements": "菜单元素",
+  "config.section.elements.note": "切换菜单中各个组件的显示与否",
+
+  "config.icons.name": "显示图标",
+  "config.icons.description": "在传送菜单中站点名称旁显示图标",
+
+  "config.areas.name": "显示区域标签",
+  "config.areas.description": "在传送菜单中以标签形式显示区域名称",
+
+  "config.separators.name": "显示分隔线",
+  "config.separators.description": "在传送菜单中的每个站点之间显示一条淡淡的线",
+
+  "config.here.name": "显示当前站点",
+  "config.here.description": "在传送菜单中显示你当前所在的站点",
+
+  "config.unavailable.name": "显示未启用站点",
+  "config.unavailable.description": "在传送菜单中显示尚无法前往的站点",
+
+  "config.section.travel": "额外调整",
+  "config.section.travel.note": "一些可以启用的额外选项",
+
+  "config.fast.name": "启用快速旅行",
+  "config.fast.description": "初次观看后，跳过乘船和乘坐巴士的过场动画",
+
+  "config.mount.name": "骑乘时使用传送",
+  "config.mount.description": "骑乘状态下也可以打开传送菜单，但只有玩家会前往目的地",
+
+  "config.section.hotkeys": "传送快捷键",
+  "config.hotkeys.note": "仅在传送菜单打开时有效",
+
+  "config.next.name": "下一站",
+  "config.next.description": "选择下一个站点；如果没有高亮的站点，则选择最底部的站点",
+
+  "config.previous.name": "上一站",
+  "config.previous.description": "选择上一个站点；如果没有高亮的站点，则选择最顶部的站点",
+
+  "config.confirm.name": "确认前往",
+  "config.confirm.description": "确认前往当前高亮的站点",
+
+  "config.close.name": "关闭菜单",
+  "config.close.description": "不前往任何地方，直接关闭传送菜单",
+
+  "config.section.renames": "重命名站点",
+  "config.renames.note": "每一对设置只会匹配一个完全相同的站点名称",
+  "config.rename.description": "查找并替换传送菜单中的站点名称",
+  "config.rename.cancel": "取消",
+  "config.rename.save": "保存",
+  "config.rename.saveClose": "保存并关闭",
+  "config.rename.add": "添加站点",
+  "config.rename.find": "查找",
+  "config.rename.replace": "替换",
+
+  "menu.youAreHere": "你在这里",
+  "menu.unavailable": "暂未开放",
+  "menu.cantAfford": "金币不足",
+
+  "network.Boat": "船",
+  "network.Bus": "巴士",
+  "network.Train": "火车"
+}

@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= 모드 활성화",
+  "config.enabled.description": "모드 전체 기능을 켜거나 끕니다",
+
+  "config.section.menu": "메뉴 옵션",
+  "config.section.menu.note": "이동 메뉴 기능을 세부 조정합니다",
+
+  "config.style.name": "메뉴 스타일",
+  "config.style.description": "이동 메뉴의 세로 위치를 결정합니다",
+  "config.style.Vanilla": "기본",
+  "config.style.Centered": "가운데",
+
+  "config.owner.name": "광산 수레 메뉴",
+  "config.owner.description": "다른 광산 수레 모드에 적용할 패치를 결정합니다",
+  "config.owner.Auto": "자동",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "광산 수레 건드리지 않기",
+
+  "config.cap.name": "최대 표시 정류장 수",
+  "config.cap.description": "목록이 스크롤되기 전에 표시할 정류장 수를 결정합니다",
+
+  "config.section.elements": "메뉴 요소",
+  "config.section.elements.note": "메뉴의 여러 구성 요소를 표시하거나 숨깁니다",
+
+  "config.icons.name": "아이콘 표시",
+  "config.icons.description": "이동 메뉴에서 정류장 이름 옆에 아이콘을 표시합니다",
+
+  "config.areas.name": "지역 태그 표시",
+  "config.areas.description": "이동 메뉴에 지역 이름을 태그 형태로 표시합니다",
+
+  "config.separators.name": "구분선 표시",
+  "config.separators.description": "이동 메뉴에서 각 정류장 사이에 옅은 선을 표시합니다",
+
+  "config.here.name": "현재 정류장 표시",
+  "config.here.description": "이동 메뉴에 현재 있는 정류장을 표시합니다",
+
+  "config.unavailable.name": "비활성 정류장 표시",
+  "config.unavailable.description": "이동 메뉴에 갈 수 없는 정류장을 표시합니다",
+
+  "config.section.travel": "추가 옵션",
+  "config.section.travel.note": "켜 볼 수 있는 몇 가지 추가 옵션입니다",
+
+  "config.fast.name": "빠른 이동 활성화",
+  "config.fast.description": "처음 본 이후에는 배와 버스 이동 장면을 건너뜁니다",
+
+  "config.mount.name": "탑승 중 이동",
+  "config.mount.description": "사용자가 탈 것에 탑승중에만 매뉴보기가 가능합니다",
+
+  "config.section.hotkeys": "이동 단축키",
+  "config.hotkeys.note": "이동 메뉴가 열려 있을 때만 작동합니다",
+
+  "config.next.name": "다음 정류장",
+  "config.next.description": "다음 정류장을 선택하며, 선택된 항목이 없으면 맨 아래 정류장을 선택합니다",
+
+  "config.previous.name": "이전 정류장",
+  "config.previous.description": "이전 정류장을 선택하며, 선택된 항목이 없으면 맨 위 정류장을 선택합니다",
+
+  "config.confirm.name": "이동 확인",
+  "config.confirm.description": "선택된 정류장으로 이동을 확정합니다",
+
+  "config.close.name": "메뉴 닫기",
+  "config.close.description": "이동하지 않고 이동 메뉴를 닫습니다",
+
+  "config.section.renames": "정류장 이름 변경",
+  "config.renames.note": "각 쌍은 정확히 일치하는 정류장 이름 하나를 찾습니다",
+  "config.rename.description": "이동 메뉴의 정류장 이름을 찾아 바꿉니다",
+  "config.rename.cancel": "취소",
+  "config.rename.save": "저장",
+  "config.rename.saveClose": "저장 후 닫기",
+  "config.rename.add": "정류장 추가",
+  "config.rename.find": "찾기",
+  "config.rename.replace": "바꾸기",
+
+  "menu.youAreHere": "현재 위치",
+  "menu.unavailable": "아직 이용할 수 없음",
+  "menu.cantAfford": "골드가 부족합니다",
+
+  "network.Boat": "배",
+  "network.Bus": "버스",
+  "network.Train": "기차"
+}

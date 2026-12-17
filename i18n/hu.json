@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Mod bekapcsolása",
+  "config.enabled.description": "A mod működésének ki-be kapcsolása",
+
+  "config.section.menu": "A menü beállításai",
+  "config.section.menu.note": "Az utazásmenü működésének finomhangolása",
+
+  "config.style.name": "A menü stílusa",
+  "config.style.description": "Megszabja az utazásmenü függőleges elhelyezését",
+  "config.style.Vanilla": "Eredeti",
+  "config.style.Centered": "Középre igazított",
+
+  "config.owner.name": "Csillemenü",
+  "config.owner.description": "Megszabja, hogy milyen patch-ek legyenek alkalmazva egyéb csillés modokra",
+  "config.owner.Auto": "Automatikus",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Csillemenük meghagyása",
+
+  "config.cap.name": "Látható megállók",
+  "config.cap.description": "Legfeljebb ennyi megálló látható, mielőtt a lista tovább gördül",
+
+  "config.section.elements": "Menüelemek",
+  "config.section.elements.note": "Bizonyos menüelemek láthatóságának ki-be kapcsolása",
+
+  "config.icons.name": "Ikonok megjelenítése",
+  "config.icons.description": "Az utazásmenüben ikonok jelennek meg a megállónevek mellett",
+
+  "config.areas.name": "Helyszíncímkék megjelenítése",
+  "config.areas.description": "Az utazásmenüben a helyszínek címkékként jelennek meg",
+
+  "config.separators.name": "Elválasztóvonalak megjelenítése",
+  "config.separators.description": "Az utazásmenüben a megállókat halvány vonalak választják el egymástól",
+
+  "config.here.name": "Jelenlegi megálló megjelenítése",
+  "config.here.description": "Az utazásmenü kijelzi, hogy melyik megállónál vagy jelenleg",
+
+  "config.unavailable.name": "Inaktív megállók megjelenítése",
+  "config.unavailable.description": "Az utazásmenü kijelzi az elérhetetlen megállókat is",
+
+  "config.section.travel": "További finomhangolások",
+  "config.section.travel.note": "Pár további finomhangolási beállítás",
+
+  "config.fast.name": "Gyors utazás",
+  "config.fast.description": "Átugorja a legelső megtekintés után a hajózós és buszozós átvezetőjeleneteket",
+
+  "config.mount.name": "Utazás nyeregből",
+  "config.mount.description": "Az utazásmenü nyeregben is megnyitható, de csak a játékos utazik",
+
+  "config.section.hotkeys": "Billentyűparancsok",
+  "config.hotkeys.note": "Csak akkor működnek, ha valamilyen utazásmenü éppen meg van nyitva",
+
+  "config.next.name": "Következő megálló",
+  "config.next.description": "Kiválasztja a következő megállót, vagy a legalsót, ha nincs semmi kijelölve",
+
+  "config.previous.name": "Előző megálló",
+  "config.previous.description": "Kiválasztja az előző megállót, vagy a legfelsőt, ha nincs semmi kijelölve",
+
+  "config.confirm.name": "Utazás megerősítése",
+  "config.confirm.description": "Megerősíti az utazást a kijelölt megállóra",
+
+  "config.close.name": "Menü bezárása",
+  "config.close.description": "Utazás nélkül bezárja az utazásmenüt",
+
+  "config.section.renames": "Megállók átnevezése",
+  "config.renames.note": "Minden szövegpár egyetlen pontos megállónevet keres",
+  "config.rename.description": "Megállónevek keresése és kicserélése az utazásmenüben",
+  "config.rename.cancel": "Mégse",
+  "config.rename.save": "Mentés",
+  "config.rename.saveClose": "Mentés és bezárás",
+  "config.rename.add": "Megálló hozzáadása",
+  "config.rename.find": "Keresés",
+  "config.rename.replace": "Kicserélés",
+
+  "menu.youAreHere": "Te most itt vagy",
+  "menu.unavailable": "Még nem elérhető",
+  "menu.cantAfford": "Nincs elég aranyad",
+
+  "network.Boat": "Hajó",
+  "network.Bus": "Busz",
+  "network.Train": "Vonat"
+}

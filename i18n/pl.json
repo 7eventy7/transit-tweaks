@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Włącz modyfikacje",
+  "config.enabled.description": "Włącz dostęp do modyfikacji",
+
+  "config.section.menu": "Opcje",
+  "config.section.menu.note": "Dostosowanie opcji Menu Podróży Transit Tweaks",
+
+  "config.style.name": "Styl Menu",
+  "config.style.description": "Dostosuj pozycje Menu Podróży Transit Tweaks",
+  "config.style.Vanilla": "Domyślny",
+  "config.style.Centered": "Wyśrodkowany",
+
+  "config.owner.name": "Menu Minecratów",
+  "config.owner.description": "Dostosowanie do innych minecart modów",
+  "config.owner.Auto": "Automatycznie",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Użyj Menu Podróży Transit Tweaks poza minecartami",
+
+  "config.cap.name": "Maksymalna ilość wyświetlanych przystanków",
+  "config.cap.description": "Dostosuj ilość wyświetlanych przystanków",
+
+  "config.section.elements": "Elementy Menu",
+  "config.section.elements.note": "Włącz wyświetlanie elementów Menu Podróży Transit Tweaks",
+
+  "config.icons.name": "Pokaż Ikony",
+  "config.icons.description": "Pokaż ikony obok nazw przystanków w Menu Podróży Transit Tweaks",
+
+  "config.areas.name": "Pokaż Tagi",
+  "config.areas.description": "Pokazuje tagi lokalizacji w Menu Podróży Transit Tweak",
+
+  "config.separators.name": "Wyświetl połączenia",
+  "config.separators.description": "Wyświetla linie łączącą przystanki w Menu Podróży Transit Tweaks",
+
+  "config.here.name": "Pokaż obecy przystanek",
+  "config.here.description": "Wyświetla przystanek przy którym obecnie się znajdujesz",
+
+  "config.unavailable.name": "Pokaż nieaktywne przystanki",
+  "config.unavailable.description": "Wyświetla przystanki obecnie niedostępne w Menu Podróży Transit Tweaks",
+
+  "config.section.travel": "Dodatkowe ustawienia",
+  "config.section.travel.note": "Kilka dodatkowych ustawień",
+
+  "config.fast.name": "Włącz szybką podróż",
+  "config.fast.description": "Pomiń filmy wprowadzające podróż łodzią oraz autobusem po pierwszym ich wyświetleniu",
+
+  "config.mount.name": "Menu Podróży podczas jazdy na wierzchowcu",
+  "config.mount.description": "Otwórz Menu Podrózy Transit Tweaks na wierzchowcu. Przenosi tylko postać gracza.",
+
+  "config.section.hotkeys": "Skróty klawiszowe",
+  "config.hotkeys.note": "Skróty działają jedynie gdy Menu Podróży Transit Tweaks jest otwarte",
+
+  "config.next.name": "Następny przystanek",
+  "config.next.description": "Zaznacz następny przystanek lub wybierz ostatni nieznaznaczony",
+
+  "config.previous.name": "Poprzedni przystanek",
+  "config.previous.description": "Zaznacz poprzedni przystanek lub wybierz pierwszy nieznaznaczony",
+
+  "config.confirm.name": "Potwierdź podróź",
+  "config.confirm.description": "Potwierdź podróź do wybranego przystanku",
+
+  "config.close.name": "Zamknij Menu",
+  "config.close.description": "Zamknij Menu podróży Transit Tweaks",
+
+  "config.section.renames": "Zmień nazwę przystanku",
+  "config.renames.note": "Każda para zawierająca dokładnie te same nazwy przystanków",
+  "config.rename.description": "Znajdź i zastąp nazwy przystanków",
+  "config.rename.cancel": "Anuluj",
+  "config.rename.save": "Zapisz",
+  "config.rename.saveClose": "Zapisz i Zamknij",
+  "config.rename.add": "Dodaj Przystanek",
+  "config.rename.find": "Szukaj",
+  "config.rename.replace": "Zastąp",
+
+  "menu.youAreHere": "Jesteś Tutaj",
+  "menu.unavailable": "Jeszcze niedostępne",
+  "menu.cantAfford": "Niewystarczająca ilość złota",
+
+  "network.Boat": "Łódź",
+  "network.Bus": "Autobus",
+  "network.Train": "Pociąg"
+}

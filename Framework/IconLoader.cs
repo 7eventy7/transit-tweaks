@@ -12,6 +12,7 @@ internal static class IconLoader
 {
     private static readonly Dictionary<string, string> Files = new(StringComparer.Ordinal);
     private static readonly Dictionary<string, Texture2D> Textures = new(StringComparer.Ordinal);
+    private static readonly Dictionary<Texture2D, Texture2D> Silhouettes = new();
 
     public static void Refresh()
     {
@@ -121,6 +122,7 @@ internal static class IconLoader
             Texture2D texture = Texture2D.FromStream(Game1.graphics.GraphicsDevice, stream);
             Premultiply(texture);
             Textures[path] = texture;
+            WhiteMask(texture);
             return texture;
         }
         catch (Exception ex)
@@ -128,6 +130,34 @@ internal static class IconLoader
             ModEntry.Log($"Couldn't load stop icon '{fileName}': {ex.Message}", StardewModdingAPI.LogLevel.Warn);
             return null;
         }
+    }
+
+    /// <summary>
+    /// White copy of a stop icon, so a tint draws a flat shadow the way dialogue text does.
+    /// </summary>
+    public static Texture2D WhiteMask(Texture2D icon)
+    {
+        if (Silhouettes.TryGetValue(icon, out Texture2D? cached))
+            return cached;
+
+        Texture2D mask = WhiteMaskUncached(icon);
+        Silhouettes[icon] = mask;
+        return mask;
+    }
+
+    private static Texture2D WhiteMaskUncached(Texture2D source)
+    {
+        var pixels = new Color[source.Width * source.Height];
+        source.GetData(pixels);
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            byte alpha = pixels[i].A;
+            pixels[i] = new Color(alpha, alpha, alpha, alpha);
+        }
+
+        var mask = new Texture2D(source.GraphicsDevice, source.Width, source.Height);
+        mask.SetData(pixels);
+        return mask;
     }
 
     /// <summary>FNA draws non-premultiplied PNG alpha too dark. Fix it once at load.</summary>

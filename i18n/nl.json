@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= Mod inschakelen",
+  "config.enabled.description": "Schakelt de functionaliteit van de hele mod",
+
+  "config.section.menu": "Menuopties",
+  "config.section.menu.note": "Afstemmen van de functionaliteit van het transitiemenu",
+
+  "config.style.name": "Menustijl",
+  "config.style.description": "Bepaald de verticale positie van het transitiemenu",
+  "config.style.Vanilla": "Vanille",
+  "config.style.Centered": "Gecentreerd",
+
+  "config.owner.name": "Mijnkartmenu",
+  "config.owner.description": "Bepaald welke patches toe te passen voor andere mijnkarmods",
+  "config.owner.Auto": "Auto",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "Leave minecarts",
+
+  "config.cap.name": "Maximale zichtbare haltes",
+  "config.cap.description": "Bepaald hoeveel haltes getoond worden voordat de lijst scrollt",
+
+  "config.section.elements": "Menu Elementen",
+  "config.section.elements.note": "Schakel de zichtbaarheid van verschillende menu componenten",
+
+  "config.icons.name": "Toon iconen",
+  "config.icons.description": "Toon iconen naast de haltenamen in het transitie menu",
+
+  "config.areas.name": "Toon plaatslabels",
+  "config.areas.description": "Toont plaatsnamen als labelachtige notities in het transitiemenu",
+
+  "config.separators.name": "Toon scheidingstekens",
+  "config.separators.description": "Toont een vage lijn tussen elke halte in het transitiemenu",
+
+  "config.here.name": "Toon de huidige halte",
+  "config.here.description": "Toont de halte waar je nu bent in het transitiemenu",
+
+  "config.unavailable.name": "Toon inactieve haltes",
+  "config.unavailable.description": "Toont haltes die niet beschikbaar zijn in het transitiemenu",
+
+  "config.section.travel": "Extra aanpassingen",
+  "config.section.travel.note": "Een paar extra opties die je aan kan zetten",
+
+  "config.fast.name": "Schakel fast travel in",
+  "config.fast.description": "Slaat de bus- en boot rit cutscenes over na de eerste bezichtiging",
+
+  "config.mount.name": "Vervoer tijdens het berijden",
+  "config.mount.description": "Opent het transitiemenu tijdens het berijden, maar alleen de speler reist",
+
+  "config.section.hotkeys": "Vervoer hotkeys",
+  "config.hotkeys.note": "Deze werken alleen wanneer een transitiemenu open is",
+
+  "config.next.name": "Volgende halte",
+  "config.next.description": "Selecteert de volgende halte, of de onderste halte wanneer niet gemarkeerd",
+
+  "config.previous.name": "Vorige halte",
+  "config.previous.description": "Selecteert de vorige halte, of de onderste halte wanneer niet gemarkeerd",
+
+  "config.confirm.name": "Bevestig reis",
+  "config.confirm.description": "Bevestig reis naar de huidig gemarkeerde halte",
+
+  "config.close.name": "Sluit menu",
+  "config.close.description": "Sluit het transitiemenu zonder te reizen",
+
+  "config.section.renames": "Wijzig halte naam",
+  "config.renames.note": "Elk paar zoekt naar één exacte halte naam",
+  "config.rename.description": "Vindt en vervang de transitiemenu halte namen",
+  "config.rename.cancel": "Annuleren",
+  "config.rename.save": "Opslaan",
+  "config.rename.saveClose": "Opslaan & Sluiten",
+  "config.rename.add": "Halte toevoegen",
+  "config.rename.find": "Vinden",
+  "config.rename.replace": "Vervangen",
+
+  "menu.youAreHere": "Jij bent hier",
+  "menu.unavailable": "Nog niet beschikbaar",
+  "menu.cantAfford": "Niet genoeg goud",
+
+  "network.Boat": "Boot",
+  "network.Bus": "Bus",
+  "network.Train": "Trein"
+}

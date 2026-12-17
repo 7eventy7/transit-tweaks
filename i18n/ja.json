@@ -1,0 +1,81 @@
+{
+  "config.enabled.name": "= MODを有効にする",
+  "config.enabled.description": "MOD全体の機能をオン・オフします。",
+
+  "config.section.menu": "メニュー設定",
+  "config.section.menu.note": "移動メニューの動作を調整します。",
+
+  "config.style.name": "メニューの表示位置",
+  "config.style.description": "移動メニューを上下のどの位置に表示するかを設定します。",
+  "config.style.Vanilla": "ゲーム標準",
+  "config.style.Centered": "中央",
+
+  "config.owner.name": "トロッコメニューの管理",
+  "config.owner.description": "他のトロッコMODと併用したときに適用するパッチを選びます。",
+  "config.owner.Auto": "自動",
+  "config.owner.TransitTweaks": "Transit Tweaks",
+  "config.owner.LeaveMinecarts": "トロッコメニューを変更しない",
+
+  "config.cap.name": "行き先の最大表示数",
+  "config.cap.description": "一覧をスクロールせずに表示できる行き先の数を設定します。",
+
+  "config.section.elements": "メニューの表示項目",
+  "config.section.elements.note": "移動メニューの各項目を表示するかを設定します。",
+
+  "config.icons.name": "アイコンを表示する",
+  "config.icons.description": "移動メニューの行き先名の横にアイコンを表示します。",
+
+  "config.areas.name": "エリア名を表示する",
+  "config.areas.description": "移動メニューにエリア名をタグとして表示します。",
+
+  "config.separators.name": "区切り線を表示する",
+  "config.separators.description": "行き先の間に薄い区切り線を表示します。",
+
+  "config.here.name": "現在地を表示する",
+  "config.here.description": "移動メニューに現在地を表示します。",
+
+  "config.unavailable.name": "利用できない行き先を表示する",
+  "config.unavailable.description": "まだ利用できない行き先も移動メニューに表示します。",
+
+  "config.section.travel": "追加設定",
+  "config.section.travel.note": "乗り物での移動に関する設定です。",
+
+  "config.fast.name": "移動シーンをスキップする",
+  "config.fast.description": "バスやボートの移動シーンを、一度見たあとはスキップします。",
+
+  "config.mount.name": "馬に乗ったままメニューを開く",
+  "config.mount.description": "馬に乗ったまま移動メニューを開けます。移動するのはプレイヤーだけです。",
+
+  "config.section.hotkeys": "移動メニューのキー設定",
+  "config.hotkeys.note": "移動メニューを開いている間だけ使えます。",
+
+  "config.next.name": "次の行き先を選ぶ",
+  "config.next.description": "次の行き先を選びます。何も選んでいない場合は一番下の行き先を選びます。",
+
+  "config.previous.name": "前の行き先を選ぶ",
+  "config.previous.description": "前の行き先を選びます。何も選んでいない場合は一番上の行き先を選びます。",
+
+  "config.confirm.name": "移動を確定する",
+  "config.confirm.description": "選んでいる行き先へ移動します。",
+
+  "config.close.name": "メニューを閉じる",
+  "config.close.description": "移動せずにメニューを閉じます。",
+
+  "config.section.renames": "行き先名の変更",
+  "config.renames.note": "各設定は、検索欄と完全に一致する行き先名に適用されます。",
+  "config.rename.description": "移動メニューに表示される行き先名を置き換えます。",
+  "config.rename.cancel": "キャンセル",
+  "config.rename.save": "保存",
+  "config.rename.saveClose": "保存して閉じる",
+  "config.rename.add": "行き先を追加",
+  "config.rename.find": "検索する名前",
+  "config.rename.replace": "置き換え後の名前",
+
+  "menu.youAreHere": "現在地",
+  "menu.unavailable": "まだ利用できません",
+  "menu.cantAfford": "お金が足りません",
+
+  "network.Boat": "ボート",
+  "network.Bus": "バス",
+  "network.Train": "列車"
+}

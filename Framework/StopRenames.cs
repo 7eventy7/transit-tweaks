@@ -36,15 +36,30 @@ internal static class StopRenames
         if (renames == null)
             return label;
 
-        string trimmed = label.Trim();
+        string tagged = TaggedLabel(label);
         foreach (NameSwap swap in renames)
         {
             if (swap == null || string.IsNullOrWhiteSpace(swap.Find) || string.IsNullOrWhiteSpace(swap.Replace))
                 continue;
-            if (string.Equals(trimmed, swap.Find.Trim(), StringComparison.Ordinal))
+            if (string.Equals(tagged, swap.Find.Trim(), StringComparison.Ordinal))
                 return swap.Replace.Trim();
         }
 
         return label;
+    }
+
+    /// <summary>
+    /// The name the menu shows, including the area in front of the dash.
+    /// A stop with no dash is tagged Stardew Valley, so Town is "Stardew Valley - Town".
+    /// </summary>
+    public static string TaggedLabel(string label)
+    {
+        string trimmed = label.Trim();
+        if (trimmed.IndexOf('-') >= 0)
+            return trimmed;
+        IconLoader.Parts(trimmed, out string name, out string area);
+        if (area.Length == 0)
+            return name;
+        return area + " - " + name;
     }
 }

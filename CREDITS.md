@@ -16,12 +16,51 @@ All the wonderful individuals that helped contribute to this mod in some way!
 ### LANGUAGE TRANSLATORS
 #### - Individuals that translated the default config into new languages
 > **Spanish / Español**  
-➤ Hejej222
+➤ mothhmanirl
 
 > **French / Français**  
-➤ Mr. Lemon
+➤ Foxman1020
+
+> **Ukrainian / Український**  
+➤ ArichiKitty
+
+> **Hindi / हिंदी**  
+➤ Aki
+
+> **Dutch / Nederlands**  
+➤ Pica
 
 > **Swedish / Svenska**  
-➤ Simondd
+➤ steffze
+
+> **Korean / 한국어**  
+➤ um food s'ecer
+
+> **Japanese / 日本語**  
+➤ mitekano23
+
+> **Polish / Polski**  
+➤ Jumperovsky
+
+> **Chinese / 中文**  
+➤ mlghtydragon
+
+> **Hungarian / Magyar**  
+➤ Vetroidmania
+
+> **German / Deutsch**  
+➤ ToxcsmWolf 
+
+> **Italian / Italiano**  
+➤ aureanium
+
+> **Russian / Русский**  
+➤ ArichiKitty
+
+> **Portuguese / Português**  
+➤ gowonstan
+
+> **Turkish / Türkçe**  
+➤ ariforange
 
 ---

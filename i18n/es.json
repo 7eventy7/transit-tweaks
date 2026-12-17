@@ -1,8 +1,8 @@
 {
   "config.enabled.name": "= Activar mod",
-  "config.enabled.description": "Activa o desactiva todas las funciones del mod",
+  "config.enabled.description": "Alternar la funcionalidad de todo el mod",
 
-  "config.section.menu": "Opciones del menú",
+  "config.section.menu": "Ajustes",
   "config.section.menu.note": "Ajustes detallados del menú de transporte",
 
   "config.style.name": "Estilo del menú",
@@ -29,7 +29,7 @@
   "config.areas.description": "Muestra los nombres de las zonas como etiquetas en el menú de transporte",
 
   "config.separators.name": "Mostrar separadores",
-  "config.separators.description": "Muestra una línea tenue entre cada parada en el menú de transporte",
+  "config.separators.description": "Muestra una línea suave entre cada parada en el menú de transporte",
 
   "config.here.name": "Mostrar parada actual",
   "config.here.description": "Muestra en el menú de transporte la parada en la que estás",
@@ -49,8 +49,8 @@
   "config.section.hotkeys": "Atajos de transporte",
   "config.hotkeys.note": "Solo funcionan mientras hay un menú de transporte abierto",
 
-  "config.next.name": "Parada siguiente",
-  "config.next.description": "Selecciona la parada siguiente, o la última si no hay ninguna resaltada",
+  "config.next.name": "Próxima parada",
+  "config.next.description": "Selecciona la próxima parada, o la última si no hay ninguna resaltada",
 
   "config.previous.name": "Parada anterior",
   "config.previous.description": "Selecciona la parada anterior, o la primera si no hay ninguna resaltada",
@@ -73,7 +73,7 @@
 
   "menu.youAreHere": "Estás aquí",
   "menu.unavailable": "Aún no disponible",
-  "menu.cantAfford": "No tienes suficiente oro",
+  "menu.cantAfford": "Oro insuficiente",
 
   "network.Boat": "Barco",
   "network.Bus": "Autobús",

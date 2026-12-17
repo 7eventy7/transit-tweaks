@@ -12,13 +12,12 @@ Getting around Stardew Valley should feel just as thoughtfully designed as the d
 *Adjust everything in-game with Generic Mod Config Menu (optional)*
 
 ### General Config:
-- **Menu Style:** Vanilla (bottom) or Centered (middle)
+- **Menu Style:** Vanilla or Centered
 - **Minecart Menu:** Auto / Transit Tweaks / Leave Minecarts
 - **Max Visible Stops:** 3 to 25
-- Show Icons, Area Tags, Separators, Current Stop, Inactive Stop
-- Next Stop, Previous Stop, Confirm Travel, Close Menu Keybinds
-- Enable Fast Travel *(default: on)*
-- Transit While Mounted *(default: off)*
+- **UI Elements:** Show Icons, Area Tags, Separators, Current Stop, Inactive Stop
+- **Keybinds:** Next Stop, Previous Stop, Confirm Travel, Close Menu
+- **Keybinds:** Enable Fast Travel / Transit While Mounted
 
 ### Rename Stops:
 Give any stop your own label in the config menu. Replacements are also used for area tags and icon lookups. Names must match exactly, including dashes and area prefixes, and entries with an empty Find or Replace field are skipped entirely.
@@ -55,9 +54,21 @@ Natively Supported Languages:
 - Russian / Русский
 - Spanish / Español
 - French / Français
+- Portuguese / Português
+- Hungarian / Magyar
+- Korean / 한국어
+- Chinese / 中文
+- Italian / Italiano
+- Japanese / 日本語
+- Turkish / Türkçe
+- German / Deutsch
 
 Additionally Supported Languages:
 - Swedish / Svenska
+- Polish / Polski
+- Dutch / Nederlands
+- Ukrainian / Українська
+- Hindi / हिन्दी
 
 ---
 
@@ -70,22 +81,17 @@ Additionally Supported Languages:
 
 ---
 
-![changelog](https://i.imgur.com/98LLbP9.png)
-
+[![changelog](https://i.imgur.com/98LLbP9.png)](https://github.com/7eventy7/transit-tweaks/blob/main/CHANGELOG.md)
 ### Check out what has been added or changed in every version!
-
-> [Changelog](CHANGELOG_URL)
 
 ---
 
-![d-credits](https://i.imgur.com/bli2jwB.png)
-
+[![credits](https://i.imgur.com/bli2jwB.png)](https://github.com/7eventy7/transit-tweaks/blob/main/CREDITS.md)
 ### All the wonderful individuals that helped contribute to this mod in some way!
 
-> [Credits](CREDITS_URL)
+---
 
-
-
+#### Footnotes
 > Please submit any issues, feedback, suggestions, or mods you would like to see support added for.
 >
 > It helps me improve the mod immensely!

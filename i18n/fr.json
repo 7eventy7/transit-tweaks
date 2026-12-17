@@ -1,79 +1,79 @@
 {
   "config.enabled.name": "= Activer le mod",
-  "config.enabled.description": "Active ou désactive toutes les fonctions du mod",
+  "config.enabled.description": "Active ou désactive toutes les fonctionnalités du mod",
 
   "config.section.menu": "Options du menu",
-  "config.section.menu.note": "Réglages précis du fonctionnement du menu de transport",
+  "config.section.menu.note": "Réglage précis des fonctionnalités du menu de transition",
 
   "config.style.name": "Style du menu",
-  "config.style.description": "Détermine la position verticale du menu de transport",
-  "config.style.Vanilla": "Original",
+  "config.style.description": "Détermine la position verticale du menu de transition",
+  "config.style.Vanilla": "Vanilla",
   "config.style.Centered": "Centré",
 
-  "config.owner.name": "Menu des wagonnets",
-  "config.owner.description": "Détermine les correctifs à appliquer pour les autres mods de wagonnets",
-  "config.owner.Auto": "Auto",
+  "config.owner.name": "Menu du wagonnet",
+  "config.owner.description": "Détermine les patchs à appliquer pour d’autres mods de wagonnet",
+  "config.owner.Auto": "Automatique",
   "config.owner.TransitTweaks": "Transit Tweaks",
-  "config.owner.LeaveMinecarts": "Ignorer les wagonnets",
+  "config.owner.LeaveMinecarts": "Ne pas modifier les wagonnets",
 
-  "config.cap.name": "Arrêts visibles max.",
-  "config.cap.description": "Détermine le nombre d'arrêts affichés avant que la liste ne défile",
+  "config.cap.name": "Nombre maximum d’arrêts visibles",
+  "config.cap.description": "Détermine combien d’arrêts sont affichés avant que la liste défile",
 
   "config.section.elements": "Éléments du menu",
-  "config.section.elements.note": "Affiche ou masque différents éléments du menu",
+  "config.section.elements.note": "Définit la visibilité des différents éléments du menu",
 
   "config.icons.name": "Afficher les icônes",
-  "config.icons.description": "Affiche des icônes à côté des noms d'arrêts dans le menu de transport",
+  "config.icons.description": "Affiche des icônes à côté des noms d’arrêts dans le menu de transition",
 
-  "config.areas.name": "Afficher les zones",
-  "config.areas.description": "Affiche les noms de zones sous forme d'étiquettes dans le menu de transport",
+  "config.areas.name": "Afficher les balises de zone",
+  "config.areas.description": "Affiche les noms de zones sous forme de balises dans le menu de transition",
 
   "config.separators.name": "Afficher les séparateurs",
-  "config.separators.description": "Affiche une fine ligne entre les arrêts dans le menu de transport",
+  "config.separators.description": "Affiche une fine ligne entre chaque arrêt dans le menu de transition",
 
-  "config.here.name": "Afficher l'arrêt actuel",
-  "config.here.description": "Affiche l'arrêt où vous vous trouvez dans le menu de transport",
+  "config.here.name": "Afficher l’arrêt actuel",
+  "config.here.description": "Affiche l’arrêt où vous vous trouvez dans le menu de transition",
 
   "config.unavailable.name": "Afficher les arrêts inactifs",
-  "config.unavailable.description": "Affiche les arrêts inaccessibles dans le menu de transport",
+  "config.unavailable.description": "Affiche les arrêts qui ne sont pas accessibles dans le menu de transition",
 
   "config.section.travel": "Ajustements supplémentaires",
-  "config.section.travel.note": "Quelques options supplémentaires à activer",
+  "config.section.travel.note": "Quelques options supplémentaires que vous pouvez activer",
 
   "config.fast.name": "Activer le voyage rapide",
-  "config.fast.description": "Passe les scènes de trajet en bateau et en bus après le premier visionnage",
+  "config.fast.description": "Passe les scènes du bateau et du trajet en bus après le premier visionnage",
 
-  "config.mount.name": "Transport à cheval",
-  "config.mount.description": "Ouvre le menu de transport à cheval, mais seul le joueur voyage",
+  "config.mount.name": "Transition sur la monture",
+  "config.mount.description": "Permet d’accéder au menu de transition sur la monture, mais seul le joueur voyage",
 
-  "config.section.hotkeys": "Raccourcis de transport",
-  "config.hotkeys.note": "Ils fonctionnent uniquement quand un menu de transport est ouvert",
+  "config.section.hotkeys": "Raccourcis de transition",
+  "config.hotkeys.note": "Ne fonctionnent que lorsqu’un menu de transition est ouvert",
 
-  "config.next.name": "Arrêt suivant",
-  "config.next.description": "Sélectionne l'arrêt suivant, ou le dernier si aucun n'est surligné",
+  "config.next.name": "Prochain arrêt",
+  "config.next.description": "Sélectionne le prochain arrêt, ou celui du bas si aucun n’est surligné",
 
   "config.previous.name": "Arrêt précédent",
-  "config.previous.description": "Sélectionne l'arrêt précédent, ou le premier si aucun n'est surligné",
+  "config.previous.description": "Sélectionne l’arrêt précédent, ou celui du haut si aucun n’est surligné",
 
   "config.confirm.name": "Confirmer le voyage",
-  "config.confirm.description": "Confirme le voyage vers l'arrêt surligné",
+  "config.confirm.description": "Confirme le voyage vers l’arrêt actuellement surligné",
 
   "config.close.name": "Fermer le menu",
-  "config.close.description": "Ferme le menu de transport sans voyager",
+  "config.close.description": "Ferme le menu de transition sans voyager",
 
   "config.section.renames": "Renommer les arrêts",
-  "config.renames.note": "Chaque paire recherche un nom d'arrêt exact",
-  "config.rename.description": "Rechercher et remplacer les noms d'arrêts du menu de transport",
+  "config.renames.note": "Chaque paire recherche un nom d’arrêt exact",
+  "config.rename.description": "Trouve et remplace les noms d’arrêts du menu de transition",
   "config.rename.cancel": "Annuler",
-  "config.rename.save": "Enregistrer",
-  "config.rename.saveClose": "Enregistrer et fermer",
+  "config.rename.save": "Sauvegarder",
+  "config.rename.saveClose": "Sauvegarder et fermer",
   "config.rename.add": "Ajouter un arrêt",
-  "config.rename.find": "Rechercher",
+  "config.rename.find": "Trouver",
   "config.rename.replace": "Remplacer",
 
   "menu.youAreHere": "Vous êtes ici",
   "menu.unavailable": "Pas encore disponible",
-  "menu.cantAfford": "Pas assez d'or",
+  "menu.cantAfford": "Pas assez d’or",
 
   "network.Boat": "Bateau",
   "network.Bus": "Bus",
